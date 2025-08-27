@@ -1,0 +1,31 @@
+.main{
+    width:100%;
+    height: 750px;
+    border: 1px solid black;
+    background-image: url(https://img.freepik.com/free-vector/gray-abstract-wireframe-background_53876-99911.jpg?semt=ais_hybrid&w=740);
+    position: absolute;
+}
+
+h2{
+    font-size: xx-large;
+     font-style: italic; 
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+     color:rgb(6, 134, 138);
+     align-self: center;
+     margin-top: 20px;
+     margin-left: 390px;
+}
+.sub{
+    width: 60%;
+    height: 500px;
+    border: 1px  beige;
+    position: absolute;
+    top: 30px;
+    left: 250px;
+}
+
+p{
+    color: rgb(12, 96, 99);
+    font-size: xx-large;
+    font-style: italic;
+}

@@ -1,0 +1,26 @@
+
+.main{
+    width: 100;
+    height: fit-content;
+    position: absolute;
+}
+
+.main img{
+    position: absolute;   
+    top: 100px;
+    left: 500px;
+}
+
+button{
+    position: absolute;   
+    top: 550px;
+    left: 700px;
+    margin: 5px;
+    border-radius: 2px;
+    color: black;
+    border-color: black;
+}
+
+button:hover{
+    background-color: rgb(227, 136, 17);
+}

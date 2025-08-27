@@ -1,0 +1,120 @@
+.main{
+    background-image: url(https://images.pexels.com/photos/1499511/pexels-photo-1499511.jpeg?cs=srgb&dl=pexels-didsss-1499511.jpg&fm=jpg);
+    margin: 0;
+    padding: 0;
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.sub{
+    width: 100%;
+    height: 720px;
+    border: 1px solid white;
+}
+
+.top{
+    width: 100%;
+    height: 360px;
+    border: 1px solid white;
+    display: flex;
+}
+
+.left{
+    width:50%;
+    height: 720px;
+    border: 1px solid white;
+    position: relative;
+}
+
+
+.overlay{
+    position: absolute;
+    left: 250px;
+    top: 190px;
+    bottom: 250px;
+    align-items: center;
+    text-shadow: 2px 3px 5px;
+    font-size:x-large;
+    color:whitesmoke;
+    z-index: 2;
+    justify-content: center;
+}
+
+.right{
+    width:50%;
+    height: 720px;
+    border: 1px solid white;
+}
+
+
+.overlay1{
+    position: absolute;
+    right: 250px;
+    top: 190px;
+    bottom: 250px;
+    align-items: center;
+    text-shadow: 2px 3px 5px;
+    font-size:x-large;
+    color:whitesmoke;
+    z-index: 2;
+    justify-content: center;
+}
+.bottom{
+     width: 100%;
+    height: 360px;
+    border: 1px solid white;
+    display: flex;
+
+}
+
+.left1{
+    width:50%;
+    height: 720px;
+    border: 1px solid white;
+}
+
+
+.overlay2{
+    position: absolute;
+    left: 250px;
+    top: 520px;
+    bottom: 250px;
+    align-items: center;
+    text-shadow: 2px 3px 5px;
+    font-size:x-large;
+    z-index: 2;
+    color:whitesmoke;
+    justify-content: center;
+}
+
+.right1{
+    width:50%;
+    height: 720px;
+    border: 1px solid white;
+}
+
+.overlay3{
+    position: absolute;
+    right: 250px;
+    top: 520px;
+    bottom: 250px;
+    z-index: 2;
+    align-items: center;
+    text-shadow: 2px 3px 5px;
+    font-size:x-large;
+    color:whitesmoke;
+    justify-content: center;
+
+}
+h3{
+    color: black;
+    font-size: medium;
+    font-style: normal;
+    font-weight: bold;
+  
+}

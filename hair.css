@@ -1,0 +1,242 @@
+.main{
+    width: 100%;
+    height: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    border: 2px solid black;
+}
+
+.one{
+    width: 100%;
+    height: 170px;
+    border: 1px solid #000000;
+    position: relative;
+}
+
+.product-img{
+    width:10%;
+    height: 140px;
+    object-fit: cover;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+    bottom: 30px;
+   
+}
+
+.two{
+    width: 100%;
+    height: 170px;
+    border: 1px solid black;
+    position: relative;
+}
+
+.product-img2{
+    width:10%;
+    height: 150px;
+    object-fit: cover;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+    bottom: 30px;
+   
+}
+.three{
+    width: 100%;
+    height: 170px;
+    border: 1px solid black;
+}
+
+
+.product-img3{
+    width:10%;
+    height: 140px;
+    object-fit: cover;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+    bottom: 30px;   
+}
+
+.four{
+    width: 100%;
+    height: 170px;
+    border: 1px solid black;
+}
+
+
+.product-img4{
+    width:10%;
+    height: 159px;
+    object-fit: cover;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+    bottom: 40px;   
+}
+
+.five{
+    width: 100%;
+    height: 170px;
+    border: 1px solid black;
+}
+
+.product-img5{
+    width:10%;
+    height: 140px;
+    object-fit: cover;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+    bottom: 30px;   
+}
+
+.six{
+    width: 100%;
+    height: 170px;
+    border: 1px solid black;
+}
+
+.product-img6{
+    width:10%;
+    height: 140px;
+    object-fit: cover;
+    justify-content: center;
+    position: relative;
+    top: 10px;
+    bottom: 30px;   
+}
+
+
+.seven{
+    width: 100%;
+    height: 170px;
+    border: 1px solid black;
+}
+.product-img7{
+    width:10%;
+    height: 130px;
+    object-fit: cover;
+    justify-content: center;
+    position: relative;
+    left: 15px;
+    top: 13px; 
+}
+
+.item{
+    font-size:x-large;
+    font-style: normal;
+    color: blue;
+    position: absolute;
+    top: 30px;
+    right: 800px;
+
+}
+
+.rating {
+    font-size: 24px;  
+    color: gold;   
+    position: absolute;
+    top: 50px;
+    
+}
+
+.item button{
+    position:relative;
+    left: 700px;
+}
+
+.item1{
+    font-size: x-large;
+    font-style: normal;
+    color: blue;
+    position: absolute;
+    top: 36px;
+    left: 240px;
+}
+
+.item1 button{
+    position:relative;
+    left: 700px;
+    bottom: 10px;
+}
+
+.item3{
+    font-size: x-large;
+    font-style: normal;
+    color: blue;
+    position: absolute;
+    top: 400px;
+    right: 740px;
+}
+
+.item3 button{
+    position:relative;
+    left: 700px;
+    bottom: 20px;
+}
+
+.item4{
+
+    font-size: x-large;
+    font-style: normal;
+    color: blue;
+    position: absolute;
+    top: 550px;
+    left: 250px;
+}
+
+.item4 button{
+    position: relative;
+    left: 700px; 
+}
+
+.item5{
+
+    font-size: x-large;
+    font-style: normal;
+    color: blue;
+    position: absolute;
+    top: 720px;
+    left: 250px;
+}
+
+.item5 button{
+    position: relative;
+    left: 700px; 
+}
+
+
+
+.item6{
+
+    font-size: x-large;
+    font-style: normal;
+    color: blue;
+    position: absolute;
+    top: 890px;
+    left: 260px;
+    
+}
+
+.item6 button{
+    position: relative;
+    left: 690px; 
+}
+
+.item7{
+
+    font-size: x-large;
+    font-style: normal;
+    color: blue;
+    position: absolute;
+    left: 260px;
+    top: 1060px;
+    
+}
+
+.item7 button{
+    position: relative;
+    left: 690px; 
+}
